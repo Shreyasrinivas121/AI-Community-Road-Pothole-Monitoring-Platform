@@ -1,0 +1,398 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+AI Pothole Detection System
+</title>
+
+<link
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+rel="stylesheet">
+
+<link
+rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+<div class="container">
+
+<a
+class="navbar-brand"
+href="community_home.html">
+
+🚧 Road Monitoring Platform
+
+</a>
+
+<button
+class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbarNav">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div
+class="collapse navbar-collapse"
+id="navbarNav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+
+<a
+class="nav-link"
+href="community_home.html">
+
+🏠 Home
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a
+class="nav-link"
+href="index.html">
+
+🎯 Detection
+
+</a>
+
+</li>
+
+<!-- DASHBOARD -->
+
+<li class="nav-item dropdown">
+
+<a
+class="nav-link dropdown-toggle"
+href="#"
+role="button"
+data-bs-toggle="dropdown">
+
+📊 Dashboards
+
+</a>
+
+<ul class="dropdown-menu">
+
+<li>
+
+<a
+class="dropdown-item"
+href="dashboard.html">
+
+Image Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a
+class="dropdown-item"
+href="video_dashboard.html">
+
+Video Dashboard
+
+</a>
+
+</li>
+
+</ul>
+
+</li>
+
+<!-- HISTORY -->
+
+<li class="nav-item dropdown">
+
+<a
+class="nav-link dropdown-toggle"
+href="#"
+role="button"
+data-bs-toggle="dropdown">
+
+📜 History
+
+</a>
+
+<ul class="dropdown-menu">
+
+<li>
+
+<a
+class="dropdown-item"
+href="history.html">
+
+Image History
+
+</a>
+
+</li>
+
+<li>
+
+<a
+class="dropdown-item"
+href="video_history.html">
+
+Video History
+
+</a>
+
+</li>
+
+</ul>
+
+</li>
+
+<!-- COMMUNITY -->
+
+<li class="nav-item dropdown">
+
+<a
+class="nav-link dropdown-toggle"
+href="#"
+role="button"
+data-bs-toggle="dropdown">
+
+🤝 Community
+
+</a>
+
+<ul class="dropdown-menu">
+
+<li>
+
+<a
+class="dropdown-item"
+href="community_dashboard.html">
+
+Community Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a
+class="dropdown-item"
+href="success_stories.html">
+
+Success Stories
+
+</a>
+
+</li>
+
+<li>
+
+<a
+class="dropdown-item"
+href="volunteer_form.html">
+
+Volunteer Form
+
+</a>
+
+</li>
+
+<li>
+
+<a
+class="dropdown-item"
+href="success_upload.html">
+
+Upload Story
+
+</a>
+
+</li>
+
+</ul>
+
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<body>
+
+<div class="container mt-3">
+
+<div class="text-center mb-4">
+
+<div class="blink-arrow">
+
+⬇️
+
+</div>
+
+<a
+href="community_home.html"
+class="btn btn-lg btn-danger px-5 py-3 community-btn">
+
+🏠 READ THIS FIRST - COMMUNITY HOME
+
+</a>
+
+</div>
+
+</div>
+
+<div class="container">
+
+<div class="alert alert-warning text-center fw-bold">
+
+📖 New User?
+
+Please visit <b>Community Home</b> first to understand the project,
+its purpose, and how to use the system.
+
+</div>
+
+</div>
+
+<div class="container mt-5">
+
+<h1 class="text-center mb-4">
+
+🚧 AI Pothole Detection System
+
+</h1>
+
+ 
+
+</div>
+
+</nav>
+
+<!-- LOCATION SECTION -->
+
+<div class="card shadow p-4 mb-4">
+
+<h4 class="mb-3">
+
+📍 Enter Location
+
+</h4>
+
+<input
+type="text"
+id="location"
+class="form-control"
+placeholder="Enter Road / Area Name (e.g. Whitefield Main Road)">
+
+</div>
+
+<!-- IMAGE DETECTION -->
+
+<div class="card shadow p-4 mb-5">
+
+<h3 class="mb-3">
+
+Image Detection
+
+</h3>
+
+<input
+type="file"
+id="imageFile"
+accept="image/*"
+class="form-control mb-3">
+
+<button
+id="detectBtn"
+class="btn btn-danger">
+
+Detect Potholes
+
+</button>
+
+<button
+id="cameraBtn"
+class="btn btn-warning mt-3">
+
+Start Live Camera
+
+</button>
+
+<div
+id="result"
+class="mt-4">
+</div>
+
+</div>
+
+<!-- VIDEO DETECTION -->
+
+<div class="card shadow p-4">
+
+<h3 class="mb-3">
+
+Video Detection
+
+</h3>
+
+<input
+type="file"
+id="videoFile"
+accept="video/*"
+class="form-control mb-3">
+
+<button
+id="videoBtn"
+class="btn btn-primary">
+
+Detect Video
+
+</button>
+
+<div
+id="videoResult"
+class="mt-4">
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+window.onload = function() {
+
+}
+
+</script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

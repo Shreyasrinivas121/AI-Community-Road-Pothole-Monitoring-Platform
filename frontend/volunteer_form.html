@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>
+Volunteer Registration
+</title>
+
+<link
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+<div class="container">
+
+<a
+class="navbar-brand"
+href="community_home.html">
+
+🚧 Road Monitoring Platform
+
+</a>
+
+<button
+class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbarNav">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div
+class="collapse navbar-collapse"
+id="navbarNav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+
+<a
+class="nav-link"
+href="community_home.html">
+
+🏠 Home
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a
+class="nav-link"
+href="index.html">
+
+🎯 Detection
+
+</a>
+
+</li>
+
+<!-- DASHBOARD -->
+
+<li class="nav-item dropdown">
+
+<a
+class="nav-link dropdown-toggle"
+href="#"
+role="button"
+data-bs-toggle="dropdown">
+
+📊 Dashboards
+
+</a>
+
+<ul class="dropdown-menu">
+
+<li>
+
+<a
+class="dropdown-item"
+href="dashboard.html">
+
+Image Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a
+class="dropdown-item"
+href="video_dashboard.html">
+
+Video Dashboard
+
+</a>
+
+</li>
+
+</ul>
+
+</li>
+
+<!-- HISTORY -->
+
+<li class="nav-item dropdown">
+
+<a
+class="nav-link dropdown-toggle"
+href="#"
+role="button"
+data-bs-toggle="dropdown">
+
+📜 History
+
+</a>
+
+<ul class="dropdown-menu">
+
+<li>
+
+<a
+class="dropdown-item"
+href="history.html">
+
+Image History
+
+</a>
+
+</li>
+
+<li>
+
+<a
+class="dropdown-item"
+href="video_history.html">
+
+Video History
+
+</a>
+
+</li>
+
+</ul>
+
+</li>
+
+<!-- COMMUNITY -->
+
+<li class="nav-item dropdown">
+
+<a
+class="nav-link dropdown-toggle"
+href="#"
+role="button"
+data-bs-toggle="dropdown">
+
+🤝 Community
+
+</a>
+
+<ul class="dropdown-menu">
+
+<li>
+
+<a
+class="dropdown-item"
+href="community_dashboard.html">
+
+Community Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a
+class="dropdown-item"
+href="success_stories.html">
+
+Success Stories
+
+</a>
+
+</li>
+
+<li>
+
+<a
+class="dropdown-item"
+href="volunteer_form.html">
+
+Volunteer Form
+
+</a>
+
+</li>
+
+<li>
+
+<a
+class="dropdown-item"
+href="success_upload.html">
+
+Upload Story
+
+</a>
+
+</li>
+
+</ul>
+
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<div class="container mt-5">
+
+<h2>
+
+🤝 Community Volunteer Form
+
+</h2>
+
+<div class="card shadow p-4 mt-4">
+
+<div class="mb-3">
+
+<label>
+Name
+</label>
+
+<input
+type="text"
+id="name"
+class="form-control">
+
+</div>
+
+<div class="mb-3">
+
+<label>
+Email
+</label>
+
+<input
+type="email"
+id="email"
+class="form-control">
+
+</div>
+
+<div class="mb-3">
+
+<label>
+Phone Number (Optional)
+</label>
+
+<input
+type="text"
+id="phone"
+class="form-control">
+
+</div>
+
+<div class="mb-3">
+
+<label>
+Location
+</label>
+
+<input
+type="text"
+id="location"
+class="form-control"
+readonly>
+
+<input
+type="hidden"
+id="image_name">
+
+<input
+type="hidden"
+id="video_name">
+</div>
+
+<div class="mb-3">
+
+<label>
+Message
+</label>
+
+<textarea
+id="message"
+class="form-control"
+rows="4"></textarea>
+
+</div>
+
+<div class="form-check mb-3">
+
+<input
+class="form-check-input"
+type="checkbox"
+id="shareConsent">
+
+<label
+class="form-check-label">
+
+I agree that my volunteer information
+may be shown in community reports and
+shared with other volunteers working
+on this road improvement activity.
+
+</label>
+
+</div>
+
+<button
+id="submitBtn"
+class="btn btn-primary">
+
+Submit Volunteer Request
+
+</button>
+
+<div
+id="status"
+class="mt-3">
+</div>
+
+</div>
+
+</div>
+
+<script src="community.js"></script>
+
+</body>
+
+</html>

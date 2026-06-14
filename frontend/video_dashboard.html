@@ -1,0 +1,353 @@
+ <!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Video Analytics Dashboard</title>
+
+<link
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+<div class="container">
+
+<a
+class="navbar-brand"
+href="community_home.html">
+
+🚧 Road Monitoring Platform
+
+</a>
+
+<button
+class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbarNav">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div
+class="collapse navbar-collapse"
+id="navbarNav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+
+<a
+class="nav-link"
+href="community_home.html">
+
+🏠 Home
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a
+class="nav-link"
+href="index.html">
+
+🎯 Detection
+
+</a>
+
+</li>
+
+<!-- DASHBOARD -->
+
+<li class="nav-item dropdown">
+
+<a
+class="nav-link dropdown-toggle"
+href="#"
+role="button"
+data-bs-toggle="dropdown">
+
+📊 Dashboards
+
+</a>
+
+<ul class="dropdown-menu">
+
+<li>
+
+<a
+class="dropdown-item"
+href="dashboard.html">
+
+Image Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a
+class="dropdown-item"
+href="video_dashboard.html">
+
+Video Dashboard
+
+</a>
+
+</li>
+
+</ul>
+
+</li>
+
+<!-- HISTORY -->
+
+<li class="nav-item dropdown">
+
+<a
+class="nav-link dropdown-toggle"
+href="#"
+role="button"
+data-bs-toggle="dropdown">
+
+📜 History
+
+</a>
+
+<ul class="dropdown-menu">
+
+<li>
+
+<a
+class="dropdown-item"
+href="history.html">
+
+Image History
+
+</a>
+
+</li>
+
+<li>
+
+<a
+class="dropdown-item"
+href="video_history.html">
+
+Video History
+
+</a>
+
+</li>
+
+</ul>
+
+</li>
+
+<!-- COMMUNITY -->
+
+<li class="nav-item dropdown">
+
+<a
+class="nav-link dropdown-toggle"
+href="#"
+role="button"
+data-bs-toggle="dropdown">
+
+🤝 Community
+
+</a>
+
+<ul class="dropdown-menu">
+
+<li>
+
+<a
+class="dropdown-item"
+href="community_dashboard.html">
+
+Community Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a
+class="dropdown-item"
+href="success_stories.html">
+
+Success Stories
+
+</a>
+
+</li>
+
+<li>
+
+<a
+class="dropdown-item"
+href="volunteer_form.html">
+
+Volunteer Form
+
+</a>
+
+</li>
+
+<li>
+
+<a
+class="dropdown-item"
+href="success_upload.html">
+
+Upload Story
+
+</a>
+
+</li>
+
+</ul>
+
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<div class="container mt-5">
+
+<h2 class="mb-4">
+Video Detection Analytics
+</h2>
+
+<div class="row">
+
+<div class="col-md-3">
+<div class="card shadow stat-card">
+<div class="card-body">
+<h5>Videos Processed</h5>
+<h1 id="videoCount">0</h1>
+</div>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="card shadow stat-card">
+<div class="card-body">
+<h5>Total Potholes</h5>
+<h1 id="videoPotholes">0</h1>
+</div>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="card shadow stat-card">
+<div class="card-body">
+<h5>Average Score</h5>
+<h1 id="videoScore">0</h1>
+</div>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="card shadow stat-card">
+<div class="card-body">
+<h5>Critical Videos</h5>
+<h1 id="criticalVideos">0</h1>
+</div>
+</div>
+</div>
+
+</div>
+
+<div class="row mt-5">
+
+<div class="col-md-12">
+
+<div class="card shadow p-4">
+
+<h4>
+Video Severity Distribution
+</h4>
+
+<canvas id="videoChart"></canvas>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="text-center mt-4">
+
+<a
+href="http://127.0.0.1:8000/export-video-excel"
+class="btn btn-success">
+
+📊 Export Video Excel
+
+</a>
+
+<a
+href="video_history.html"
+class="btn btn-primary">
+
+🎥 Video History
+
+</a>
+
+</div>
+<!-- Latest Video Section -->
+
+<div class="row mt-5">
+
+<div class="col-md-12">
+
+<div class="card shadow p-4">
+
+<h4 class="mb-3">
+Latest Processed Video
+</h4>
+
+<video
+id="latestVideo"
+controls
+width="100%">
+</video>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="video_dashboard.js"></script>
+
+</body>
+
+</html>
